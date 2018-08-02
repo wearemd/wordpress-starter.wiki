@@ -43,7 +43,8 @@ foreach (IMAGE_SIZES as $name => $width){
 **usage in twig templates**
 
 ```twig
-<img {{lazy_src(image)}}>
+{# For ACF field #}
+<img {{lazy_src(post.get_field('some-group-with-an-image'))}}>
 ```
 
 **generate images**
