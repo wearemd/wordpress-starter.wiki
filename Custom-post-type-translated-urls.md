@@ -1,4 +1,5 @@
+**post-types/your-post-type.php**
+
 ```php
-// in your post-type.php
-'rewrite' => array('slug' => __('things')),
+'rewrite' => array('slug' => __('your-post-types')),
 ```
