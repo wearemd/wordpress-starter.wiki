@@ -39,3 +39,7 @@ foreach (IMAGE_SIZES as $name => $width){
 ```twig
 <img {{lazy_src(image)}}>
 ```
+
+**generate images**
+
+`make images`
