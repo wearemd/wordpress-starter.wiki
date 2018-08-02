@@ -1,5 +1,11 @@
 For lazyloading we use [lazysizes](https://github.com/aFarkas/lazysizes).
 
+**app.js**
+
+```javascript
+import lazysizes from 'lazysizes'
+```
+
 **functions.php**
 
 ```php
