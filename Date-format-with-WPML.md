@@ -15,6 +15,5 @@ add_filter('option_date_format', 'translate_date_format');
 **usage in twig templates**
 
 ```twig
-{# in your twig template #}
 {{__('Published on %s')|format(date) }}
 ```
