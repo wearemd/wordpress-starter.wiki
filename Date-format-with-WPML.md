@@ -13,5 +13,5 @@ add_filter('option_date_format', 'translate_date_format');
 
 ```twig
 {# in your twig template #}
-{{__('Publiée le %s')|format(date) }}
+{{__('Published on %s')|format(date) }}
 ```
