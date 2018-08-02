@@ -1,5 +1,6 @@
+**functions.php**
+
 ```php
-// functions.php
 // Hide default wysiwyg for specific pages
 add_action( 'admin_head', 'hide_editor' );
 function hide_editor() {
