@@ -1,3 +1,5 @@
+**functions.php**
+
 ```php
 function add_text_input_classes($content) {
     $doc = new DOMDocument();
