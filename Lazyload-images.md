@@ -10,8 +10,8 @@ import lazysizes from 'lazysizes'
 
 ```php
 add_filter( 'timber/twig', function( \Twig_Environment $twig ) {
-// Hande lazysizes img src/srcset
-    $twig->addFunction(new Timber\Twig_Function('lazy_src', function($field, $extra_class = '', $default_size = 'tablet'){
+    // Handle lazysizes img src/srcset
+    $twig->addFunction(new Timber\Twig_Function('lazy_src', function($field, $extra_class = ''){
         $image  = new Timber\Image($field['image']);
         $srcset = [];
 
@@ -19,7 +19,6 @@ add_filter( 'timber/twig', function( \Twig_Environment $twig ) {
             array_push($srcset, $image->src($name).' '.$width.'w');   
         } 
 
-        // return 'src="'.$image->src($default_size).'" data-srcset="'.join(',', $srcset).'" class="lazyload"';
         return 'data-srcset="'.join(',', $srcset).'" class="lazyload '.$extra_class.'"';
     }));  
 
@@ -40,13 +39,13 @@ foreach (IMAGE_SIZES as $name => $width){
 }
 ```
 
-**usage in twig templates**
+**Usage in twig templates**
 
 ```twig
 {# For ACF field #}
 <img {{lazy_src(post.get_field('some-group-with-an-image'))}}>
 ```
 
-**generate images**
+**Generate images**
 
 `make images`
