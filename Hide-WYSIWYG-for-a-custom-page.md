@@ -1,7 +1,7 @@
 **functions.php**
 
 ```php
-// Hide default wysiwyg for specific pages
+// Hide default WYSIWYG for specific pages
 add_action( 'admin_head', 'hide_editor' );
 function hide_editor() {
     $template_file = basename( get_page_template() );
