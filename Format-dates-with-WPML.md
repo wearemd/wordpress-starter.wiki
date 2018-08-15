@@ -1,4 +1,4 @@
-Automaticaly format date attribute based on the given date format in WPML > String translation
+Automatically format date attribute based on the given date format in WPML > String translation
 
 **functions.php**
 
@@ -12,7 +12,7 @@ function translate_date_format($format) {
 add_filter('option_date_format', 'translate_date_format');
 ```
 
-**usage in twig templates**
+**Usage in Twig templates**
 
 ```twig
 {{__('Published on %s')|format(date) }}
