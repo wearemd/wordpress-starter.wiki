@@ -1,1 +1,1 @@
-Welcome to the template-wp-website wiki!
+Welcome to the WordPress starter wiki!
