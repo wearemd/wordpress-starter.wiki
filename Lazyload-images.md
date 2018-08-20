@@ -39,6 +39,13 @@ foreach (IMAGE_SIZES as $name => $width){
 }
 ```
 
+**Makefile**
+
+```make
+images: ## Regenerate images
+  $(WPCLI) media regenerate --yes
+```
+
 **Usage in twig templates**
 
 ```twig
