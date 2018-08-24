@@ -33,7 +33,7 @@ function append_attr_to_element(&$element, $attr, $value) {
         $attrs = explode(' ', $element->getAttribute($attr)); 
 
         if(!in_array($value, $attrs))
-            $attrs[] = $value; //Append the new value
+            $attrs[] = $value; // Append the new value
 
         // Clean existing values
         $attrs = array_map('trim', array_filter($attrs)); 
