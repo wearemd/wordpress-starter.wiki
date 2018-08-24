@@ -42,6 +42,6 @@ function append_attr_to_element(&$element, $attr, $value) {
         $element->setAttribute($attr, implode(' ', $attrs)); 
     }
     else
-        $element->setAttribute($attr, $value); //Set attribute
+        $element->setAttribute($attr, $value); // Set attribute
 }
 ```
