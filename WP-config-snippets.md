@@ -1,10 +1,10 @@
 **Change URL** 
 ```php
-define('WP_HOME','http://localhost:3010');
-define('WP_SITEURL','http://localhost:3010');
+define('WP_HOME', 'http://localhost:3010');
+define('WP_SITEURL', 'http://localhost:3010');
 ```
 
 **Debug**
 ```php
-define( 'WP_DEBUG', true );
+define('WP_DEBUG', true);
 ```
