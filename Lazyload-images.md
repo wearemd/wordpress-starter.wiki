@@ -50,7 +50,7 @@ images: ## Regenerate images
 
 ```twig
 {# For ACF field #}
-<img {{lazy_src(post.get_field('some-group-with-an-image'))}}>
+<img {{lazy_src(post.get_field('some-group-with-an-image'))}} alt="">
 ```
 
 **Generate images**
