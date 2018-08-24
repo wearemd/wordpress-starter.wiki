@@ -46,7 +46,7 @@ images: ## Regenerate images
   $(WPCLI) media regenerate --yes
 ```
 
-**Usage in twig templates**
+**Usage in Twig templates**
 
 ```twig
 {# For ACF field #}
